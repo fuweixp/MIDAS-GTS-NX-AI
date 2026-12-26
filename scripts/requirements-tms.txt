@@ -1,0 +1,4 @@
+-r requirements.txt
+scipy>=1.13,<2
+plotly>=5.24,<7
+cadquery-ocp-novtk==8.0.1.1.0
